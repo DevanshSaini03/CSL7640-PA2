@@ -1,0 +1,17 @@
+Source files: 396
+Sentences: 5834
+Tokens: 147128
+Vocab size: 4903
+Corpus size: 1.180 MB
+
+Top-10 words:
+department, 7240
+engineering, 2691
+office, 1762
+institute, 1733
+technology, 1617
+school, 1289
+research, 1280
+infrastructure, 1174
+center, 1170
+digital, 1065

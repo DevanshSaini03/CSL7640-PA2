@@ -1,0 +1,13 @@
+==================================================
+  EVALUATION REPORT
+==================================================
+  Model             Novelty%   Diversity%
+----------------------------------------
+  VanillaRNN          99.2%       81.6%
+  BLSTM              100.0%       80.2%
+  AttentionRNN       100.0%       41.6%
+
+Parameter counts:
+  VanillaRNN: 87,856 params  (0.335 MB)
+  BLSTM: 618,032 params  (2.358 MB)
+  AttentionRNN: 260,208 params  (0.993 MB)
